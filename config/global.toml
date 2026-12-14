@@ -6,5 +6,5 @@ osc52 = "CopyPaste"
 
 [terminal.shell]
 args = ["--login"]
-program = "/bin/zsh"
+program = "/opt/homebrew/bin/zsh"
 
